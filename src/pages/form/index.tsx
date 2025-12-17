@@ -32,7 +32,7 @@ const Form:FC = () => {
       setContent("")
       setSelectedTags([])
     }
-  })
+  }, [])
 
 
 // tüm notların etiketlerini al
